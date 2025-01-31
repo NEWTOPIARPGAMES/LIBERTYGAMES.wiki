@@ -1,0 +1,2 @@
+                                                             LIBERTYGAMES LAUNCHER DOWNLOAD PAGE
+scarica la versione 01 beta del libertygames launcher setup [qui](https://raw.githubusercontent.com/NEWTOPIARPGAMES/LIBERTYGAMES/main/libertygames_launcher.exe)
